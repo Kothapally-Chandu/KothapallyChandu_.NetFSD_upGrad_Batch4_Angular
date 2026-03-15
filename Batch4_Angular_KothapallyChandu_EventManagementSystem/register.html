@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>upGrad Events - Register</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Upgrad Events</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Title -->
+  <div class="container">
+    <h2 class="page-title">Event Registration</h2>
+  </div>
+
+  <main class="container mb-5">
+    <div class="row">
+      <!-- Event Details Card -->
+      <div class="col-12 mb-4">
+        <div class="card p-3 shadow-sm border-0" id="eventDetailsCard" style="display: none;">
+          <div class="card-body">
+            <h5 class="card-title fw-bold mb-3">Event Details</h5>
+            <div class="mb-2"><strong>ID:</strong> <span id="eId"></span></div>
+            <div class="mb-2"><strong>Name:</strong> <span id="eName"></span></div>
+            <div class="mb-2"><strong>Category:</strong> <span id="eCategory"></span></div>
+            <div class="mb-2"><strong>Date:</strong> <span id="eDate"></span></div>
+            <div><strong>Time:</strong> <span id="eTime"></span></div>
+          </div>
+        </div>
+        <div id="noEventMsg" class="alert alert-warning" style="display: none;">
+          No event selected or event not found. <a href="index.html" class="alert-link">Return to Home</a>.
+        </div>
+      </div>
+
+      <!-- Participant Details Card -->
+      <div class="col-12" id="registrationFormSection" style="display: none;">
+        <div class="card p-3 shadow-sm border-0">
+          <div class="card-body">
+            <h5 class="card-title fw-bold mb-3">Participant Details</h5>
+            <form id="registerForm">
+              <div class="mb-3">
+                <input type="text" class="form-control" id="firstName" placeholder="First Name" required>
+              </div>
+              <div class="mb-3">
+                <input type="text" class="form-control" id="lastName" placeholder="Last Name" required>
+              </div>
+              <div class="mb-3">
+                <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+              </div>
+              <button type="submit" class="btn btn-success px-4" style="background-color: #198754;">Register</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>
